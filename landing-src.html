@@ -1,0 +1,282 @@
+<!doctype html>
+<html lang="pt-PT">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Barro em Casa · 80 peças com moldes em tamanho real, sem forno</title>
+<meta name="description" content="80 peças decorativas de barro que seca ao ar, com moldes 1:1 em A4 e guias passo a passo. Sem forno e sem roda.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500&family=Work+Sans:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{
+  --fondo:#F3EBDD; --alterno:#E9D9BC; --tarjeta:#FBF7EE; --borde:#CDB48C;
+  --terra:#B85C38; --terra-d:#8E4427; --tinta:#2C4A6B;
+  --titulo:#3B2A1A; --cuerpo:#4A3A2A; --suave:#7A6650; --alerta:#A8322D;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--fondo);color:var(--cuerpo);font:400 17px/1.65 'Work Sans',system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+img{max-width:100%;height:auto;display:block}
+.w{max-width:1080px;margin:0 auto;padding:0 20px}
+.eng{max-width:760px}
+section{padding:64px 0}
+.alt{background:var(--alterno)}
+h1,h2,.serif{font-family:'Fraunces',Georgia,serif;font-weight:500;color:var(--titulo);line-height:1.15}
+h1{font-size:clamp(34px,5vw,52px);text-align:center}
+h2{font-size:clamp(27px,3.6vw,34px);text-align:center;margin-bottom:12px}
+h3{font-size:20px;font-weight:500;color:var(--titulo);line-height:1.3}
+.bajada{text-align:center;color:var(--suave);max-width:640px;margin:0 auto 36px}
+.etq{font-size:11px;font-weight:500;letter-spacing:.10em;text-transform:uppercase;color:var(--suave)}
+.btn{display:inline-block;background:var(--terra);color:var(--tarjeta);font-weight:500;font-size:17px;text-decoration:none;padding:16px 30px;border-radius:6px;border-bottom:3px solid var(--terra-d);text-align:center}
+.btn:hover{background:var(--terra-d)}
+.centro{text-align:center}
+.corte{border-top:1.5px dashed var(--terra);position:relative;margin:0 auto;max-width:1080px}
+.corte span{position:absolute;left:50%;top:-10px;transform:translateX(-50%);background:inherit;padding:0 10px;font-size:11px;letter-spacing:.10em;color:var(--suave)}
+/* barra */
+.barra{background:var(--terra-d);color:var(--tarjeta);font-size:14px;font-weight:500;text-align:center;padding:10px 16px;letter-spacing:.02em}
+.barra b{color:var(--fondo)}
+/* hero */
+.hero{padding:44px 0 56px}
+.sub{text-align:center;font-size:19px;max-width:680px;margin:16px auto 20px}
+.chips{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-bottom:28px}
+.chip{border:1px solid var(--borde);background:var(--tarjeta);border-radius:999px;padding:6px 14px;font-size:14px;font-weight:500;color:var(--titulo)}
+/* hueco de imagen: contorno de molde hasta que llegue la foto */
+.img{background:var(--tarjeta);border:1.5px dashed var(--terra);border-radius:6px;display:flex;align-items:center;justify-content:center;text-align:center;color:var(--suave);font-size:13px;padding:14px;position:relative}
+.img::after{content:attr(data-sello);position:absolute;right:10px;bottom:8px;font-size:10px;letter-spacing:.10em;color:var(--suave)}
+.foto{width:100%;object-fit:cover;border-radius:6px;border:1px solid var(--borde);background:var(--tarjeta)}
+.r23{aspect-ratio:2/3}.r32{aspect-ratio:3/2}.r169{aspect-ratio:16/9}.r11{aspect-ratio:1/1}.r45{aspect-ratio:4/5}
+.hero .foto{display:block;max-width:900px;margin:0 auto 28px}
+.hero .img{max-width:900px;margin:0 auto 28px}
+/* tarjetas */
+.g4{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.g3{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.g2{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
+.card{background:var(--tarjeta);border:1px solid var(--borde);border-radius:6px;padding:22px}
+.card p{font-size:15px;margin-top:6px}
+.num{font-family:'Fraunces',Georgia,serif;font-size:34px;color:var(--terra);line-height:1;margin-bottom:10px}
+/* oferta */
+.oferta{max-width:620px;margin:0 auto;background:var(--tarjeta);border:1.5px dashed var(--terra);border-radius:6px;padding:30px 26px}
+.oferta h2{margin-bottom:6px}
+.lista{list-style:none;margin:20px 0}
+.lista li{display:flex;justify-content:space-between;gap:12px;padding:10px 0;border-bottom:1px solid var(--borde);font-size:16px}
+.lista li span:first-child::before{content:"✓ ";color:var(--terra);font-weight:500}
+.lista .v{color:var(--suave);white-space:nowrap}
+.natal{background:var(--fondo);border:1px solid var(--borde);border-radius:6px;padding:16px;margin:6px 0 20px}
+.natal .fila{display:flex;justify-content:space-between;align-items:baseline;gap:10px}
+.natal s{color:var(--suave)}
+.gratis{font-weight:500;color:var(--terra)}
+.total{text-align:center;color:var(--suave)}
+.total s{font-size:20px}
+.precio{text-align:center;font-family:'Fraunces',Georgia,serif;font-size:72px;color:var(--tinta);line-height:1.05}
+.pildora{display:block;width:fit-content;margin:10px auto 6px;background:var(--alterno);color:var(--titulo);border-radius:14px;padding:8px 18px;font-size:17px;text-align:center}
+.pago{text-align:center;font-size:14px;color:var(--suave);margin-bottom:18px}
+.oferta .btn{display:block}
+.garantia{display:flex;gap:12px;align-items:flex-start;margin-top:18px;font-size:14px}
+.sello{flex:0 0 auto;border:1.5px solid var(--terra);color:var(--terra);border-radius:6px;padding:6px 8px;font-size:11px;font-weight:500;letter-spacing:.08em;text-align:center;line-height:1.3}
+.urgencia{text-align:center;font-size:14px;margin-top:14px;color:var(--titulo)}
+.sangre{background:var(--terra-d)}
+.sangre h2,.sangre .bajada{color:var(--tarjeta)}
+/* colecciones */
+.col h3{margin-top:12px}
+.col .etq{display:block;margin-top:2px}
+/* faq */
+.faq details{background:var(--tarjeta);border:1px solid var(--borde);border-radius:6px;margin-bottom:10px}
+.faq summary{cursor:pointer;padding:16px 18px;font-weight:500;color:var(--titulo);list-style:none;position:relative;padding-right:44px}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";position:absolute;right:18px;top:12px;font-size:22px;color:var(--terra)}
+.faq details[open] summary::after{content:"–"}
+.faq details p{padding:0 18px 16px;font-size:16px}
+footer{padding:36px 0;font-size:13px;color:var(--suave);text-align:center}
+footer a{color:var(--suave)}
+@media(max-width:860px){.g4{grid-template-columns:repeat(2,1fr)}.g3{grid-template-columns:1fr}}
+@media(max-width:520px){section{padding:48px 0}.g4,.g2{grid-template-columns:1fr}.precio{font-size:60px}.oferta{padding:24px 18px}}
+</style>
+</head>
+<body>
+
+<!-- ==== 0. BARRA DE OFERTA ==== -->
+<div class="barra">Oferta de Natal · <b>15 peças de Natal de oferta</b> até 24 de dezembro</div>
+
+<!-- ==== 1. HERO ==== -->
+<section class="hero">
+  <div class="w">
+    <h1>Peças de barro que parecem compradas.</h1>
+    <p class="sub">Faz a primeira esta tarde, mesmo sem nunca ter tocado em barro: <b>80 peças com moldes <span translate="no">1:1</span></b> e guias passo a passo, + 15 de Natal.</p>
+    <div class="chips"><span class="chip">✓ Sem forno</span><span class="chip">✓ Sem roda</span><span class="chip">✓ Barro que seca ao ar</span></div>
+    <img class="foto r32" src="https://omnia178.github.io/barro-em-casa/img/hero.jpg" fetchpriority="high" alt="Foto do pack: guias e moldes impressos sobre papel kraft, com peças terminadas por cima">
+    <div class="centro"><a class="btn" href="#oferta">Sim, quero fazer as minhas peças</a></div>
+  </div>
+</section>
+
+<!-- ==== 2. BENEFÍCIOS (4) ==== -->
+<section style="padding-top:0">
+  <div class="w g4">
+    <div class="card"><h3>Sem atelier nem equipamento</h3><p>Fazes tudo na mesa da cozinha, com barro que seca ao ar e o que já tens em casa.</p></div>
+    <div class="card"><h3>Caderno de Técnicas incluído</h3><p>Aprendes as técnicas ilustradas passo a passo e evitas os erros de quem começa.</p></div>
+    <div class="card"><h3>80 + 15 peças prontas a fazer</h3><p>Peças decorativas para a casa, mais 15 de Natal de oferta.</p></div>
+    <div class="card"><h3>Moldes <span translate="no">1:1</span> de precisão</h3><p>Imprimes, confirmas a escala no quadrado de controlo e começas a moldar.</p></div>
+  </div>
+</section>
+
+<!-- ==== 3. OFERTA 1 ==== -->
+<section class="alt" id="oferta">
+  <div class="w">
+    <div class="oferta">
+      <p class="etq centro">Oferta de Natal · 15 peças de oferta</p>
+      <h2>A tua próxima peça está à espera</h2>
+      <ul class="lista">
+        <li><span>Biblioteca Barro em Casa: 80 peças × 3 tamanhos</span><span class="v" translate="no">19,90 €</span></li>
+        <li><span>Caderno de Técnicas Ilustradas</span><span class="v" translate="no">7,90 €</span></li>
+        <li><span>Guia de Erros e Secagem</span><span class="v" translate="no">5,63 €</span></li>
+        <li><span>Roteiro «As tuas primeiras 5 peças»</span><span class="v" translate="no">4,99 €</span></li>
+        <li><span>Lista de Materiais (com o que encontras em Portugal)</span><span class="v" translate="no">3,99 €</span></li>
+        <li><span>Guia «O que fazer e o que não fazer» com este barro</span><span class="v" translate="no">2,49 €</span></li>
+      </ul>
+      <div class="natal">
+        <p class="etq">O teu presente de Natal</p>
+        <div class="fila"><h3>Coleção de Natal: 15 peças</h3><span><s translate="no">5 €</s> <span class="gratis">GRÁTIS</span></span></div>
+        <p style="font-size:15px;margin-top:4px">Enfeites e prendas feitos à mão, com moldes e passo a passo, como as restantes. Fica contigo para sempre.</p>
+      </div>
+      <p class="total">Valor total <s translate="no">49,90 €</s></p>
+      <p class="precio" translate="no">17,90 €</p>
+      <span class="pildora">Hoje poupas <b translate="no">32,00 €</b> — <b translate="no">64 %</b> menos</span>
+      <p class="pago">Pagamento único · Download imediato · Sem subscrição</p>
+      <a class="btn" href="/checkout">Sim, quero fazer as minhas peças</a>
+      <div class="garantia"><span class="sello">PEÇA<br>CERTA<br>7 DIAS</span><p>Faz a primeira peça do roteiro seguindo o molde. Se não te sair com a medida certa, escreve-nos nos 7 dias seguintes à compra e devolvemos-te o dinheiro.</p></div>
+      <p class="urgencia">A Coleção de Natal vem de oferta até 24 de dezembro. Depois, o preço mantém-se: é a coleção que deixa de vir incluída.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ==== 4. VÊ COMO É SIMPLES ==== -->
+<section>
+  <div class="w">
+    <h2>Vê como é simples</h2>
+    <p class="bajada">Da primeira placa de barro à peça na prateleira: vê como tudo encaixa.</p>
+    <img class="foto r32" src="https://omnia178.github.io/barro-em-casa/img/processo.jpg" alt="Foto do processo: o molde impresso sobre a placa de barro, a faca a cortar pela marca" loading="lazy" style="display:block;max-width:900px;margin:0 auto 30px">
+    <div class="g3">
+      <div class="card"><p class="etq">01 · A inspiração</p><h3>Peças bonitas, feitas por ti</h3><p>Decoração de barro que seca ao ar para mostrar e usar em casa.</p></div>
+      <div class="card"><p class="etq">02 · O molde</p><h3>Segue o molde</h3><p>Imprimes o molde, decalca-lo na placa e segues os passos ao teu ritmo.</p></div>
+      <div class="card"><p class="etq">03 · Os guias</p><h3>Tudo num só sítio</h3><p>Moldes para imprimir e instruções ilustradas para não te perderes.</p></div>
+    </div>
+  </div>
+</section>
+
+<div class="corte" style="background:var(--fondo)"><span translate="no">— 120 MM —</span></div>
+
+<!-- ==== 5. O QUE VEM NO PACK ==== -->
+<section class="alt">
+  <div class="w">
+    <h2>O que vem no pack</h2>
+    <p class="bajada">Tudo em PDF: lês no telemóvel e imprimes em casa, em A4.</p>
+
+    <div class="g2" style="align-items:center;margin-bottom:44px">
+      <img class="foto r11" src="https://omnia178.github.io/barro-em-casa/img/caderno.jpg" alt="Mockup do Caderno de Técnicas aberto sobre a mesa" loading="lazy">
+      <div><p class="etq">Caderno de Técnicas Ilustradas</p><h3 class="serif" style="font-size:28px;margin:6px 0 10px">Do zero à primeira peça</h3><p>As técnicas base ilustradas passo a passo: amassar, estender a placa, decalcar, cortar, unir, alisar e secar. E os acabamentos de estúdio: texturas, aguadas e rebordo dourado. Sem horas de vídeo para ver.</p></div>
+    </div>
+
+    <div class="g2" style="align-items:center;margin-bottom:44px">
+      <div><p class="etq">Biblioteca Barro em Casa</p><h3 class="serif" style="font-size:28px;margin:6px 0 10px">80 + 15 peças prontas a fazer</h3><p>Uma biblioteca completa de peças decorativas de barro que seca ao ar, organizada em 5 coleções, mais a Coleção de Natal. Cada peça em 3 tamanhos: pequeno, médio e grande.</p></div>
+      <img class="foto r23" src="https://omnia178.github.io/barro-em-casa/img/vistazo-molde.jpg" alt="Página do molde: contorno da peça com as medidas em milímetros" loading="lazy">
+    </div>
+
+    <h3 class="centro serif" style="font-size:26px;margin-bottom:6px">Em cada peça</h3>
+    <p class="bajada" style="margin-bottom:22px">Cada peça vem como um conjunto completo e organizado:</p>
+    <div class="g3" style="margin-bottom:48px">
+      <div class="card"><h3>Guia passo a passo</h3><p>Instruções claras, materiais, tempo de secagem e dicas.</p></div>
+      <div class="card"><h3>Molde <span translate="no">1:1</span> para imprimir</h3><p>Imprimes, confirmas a escala e decalcas o desenho no barro.</p></div>
+      <div class="card"><h3>Guia visual</h3><p>Segues a construção em desenhos, passo a passo.</p></div>
+    </div>
+
+    <h3 class="centro serif" style="font-size:26px;margin-bottom:22px">6 coleções</h3>
+    <div class="g3 col">
+      <div><img class="foto r11" src="https://omnia178.github.io/barro-em-casa/img/col-jarras.jpg" alt="Jarras com flores secas e cachepots" loading="lazy"><h3>1. Jarras e botânica</h3><span class="etq">18 peças</span></div>
+      <div><img class="foto r11" src="https://omnia178.github.io/barro-em-casa/img/col-luz.jpg" alt="Porta-velas e porta-incensos" loading="lazy"><h3>2. Luz e aroma</h3><span class="etq">14 peças</span></div>
+      <div><img class="foto r11" src="https://omnia178.github.io/barro-em-casa/img/col-organizacao.jpg" alt="Porta-joias, bandejas e porta-lápis" loading="lazy"><h3>3. Organização</h3><span class="etq">22 peças</span></div>
+      <div><img class="foto r11" src="https://omnia178.github.io/barro-em-casa/img/col-prateleiras.jpg" alt="Figuras e peças abstratas numa prateleira" loading="lazy"><h3>4. Prateleiras e decoração</h3><span class="etq">13 peças</span></div>
+      <div><img class="foto r11" src="https://omnia178.github.io/barro-em-casa/img/col-parede.jpg" alt="Arte de parede em barro" loading="lazy"><h3>5. Arte de parede</h3><span class="etq">13 peças</span></div>
+      <div><img class="foto r11" src="https://omnia178.github.io/barro-em-casa/img/col-natal.jpg" alt="Enfeites de Natal em barro branco" loading="lazy"><h3>6. Coleção de Natal (oferta)</h3><span class="etq">15 peças</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ==== 6. OFERTA 2 ==== -->
+<section class="sangre">
+  <div class="w">
+    <h2>O pack completo + 15 peças de Natal</h2>
+    <p class="bajada">Tudo o que precisas para fazer a primeira peça esta tarde.</p>
+    <div class="oferta">
+      <ul class="lista" style="margin-top:0">
+        <li><span>Biblioteca Barro em Casa: 80 peças × 3 tamanhos</span><span class="v" translate="no">19,90 €</span></li>
+        <li><span>Caderno de Técnicas Ilustradas</span><span class="v" translate="no">7,90 €</span></li>
+        <li><span>Guia de Erros e Secagem</span><span class="v" translate="no">5,63 €</span></li>
+        <li><span>Roteiro «As tuas primeiras 5 peças»</span><span class="v" translate="no">4,99 €</span></li>
+        <li><span>Lista de Materiais (com o que encontras em Portugal)</span><span class="v" translate="no">3,99 €</span></li>
+        <li><span>Guia «O que fazer e o que não fazer» com este barro</span><span class="v" translate="no">2,49 €</span></li>
+      </ul>
+      <div class="natal">
+        <p class="etq">O teu presente de Natal</p>
+        <div class="fila"><h3>Coleção de Natal: 15 peças</h3><span><s translate="no">5 €</s> <span class="gratis">GRÁTIS</span></span></div>
+      </div>
+      <p class="total">Valor total <s translate="no">49,90 €</s></p>
+      <p class="precio" translate="no">17,90 €</p>
+      <span class="pildora">Hoje poupas <b translate="no">32,00 €</b> — <b translate="no">64 %</b> menos</span>
+      <p class="pago">Pagamento único · Download imediato · Sem subscrição</p>
+      <a class="btn" href="/checkout">Sim, quero fazer as minhas peças</a>
+      <div class="garantia"><span class="sello">PEÇA<br>CERTA<br>7 DIAS</span><p>Se a primeira peça do roteiro não te sair com a medida certa, devolvemos-te o dinheiro nos 7 dias seguintes à compra.</p></div>
+      <p class="urgencia">A Coleção de Natal vem de oferta até 24 de dezembro.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ==== 7. 3 PASSOS ==== -->
+<section>
+  <div class="w">
+    <h2>Três passos simples</h2>
+    <p class="bajada">O molde faz a medida por ti. As tuas mãos só têm de fazer os acabamentos.</p>
+    <div class="g3">
+      <div class="card centro"><p class="num">01</p><h3>Imprime</h3><p>Escolhe a peça e imprime o molde em A4.</p></div>
+      <div class="card centro"><p class="num">02</p><h3>Decalca</h3><p>Pousa o molde sobre a placa de barro e contorna as linhas.</p></div>
+      <div class="card centro"><p class="num">03</p><h3>Monta</h3><p>Corta pela marca, une, deixa secar e põe a peça no sítio dela.</p></div>
+    </div>
+    <div class="centro" style="margin-top:30px"><a class="btn" href="#oferta">Sim, quero fazer as minhas peças</a></div>
+  </div>
+</section>
+
+<!-- ==== 8. FAQ ==== -->
+<section class="alt faq">
+  <div class="w eng">
+    <h2>Perguntas frequentes</h2>
+    <p class="bajada"></p>
+    <details><summary>Nunca trabalhei com barro. Consigo?</summary><p>Sim. Cada peça indica o nível, e o Roteiro «As tuas primeiras 5 peças» começa por uma que fazes numa tarde. O molde faz a medida por ti.</p></details>
+    <details><summary>Preciso de forno ou de roda de oleiro?</summary><p>Não. Usas pasta que seca ao ar, um rolo, uma faca e uma impressora. A Lista de Materiais diz o que comprar em Portugal (cerca de 20 €).</p></details>
+    <details><summary>Posso usar as peças com comida ou água?</summary><p>Não. São peças decorativas e de uso seco: jarras para flores secas, cachepots, porta-velas, porta-joias. O barro que seca ao ar não é próprio para alimentos nem para água, e o guia «O que fazer e o que não fazer» explica como protegê-las.</p></details>
+    <details><summary>Quanto tempo demora a secar?</summary><p>Depende da espessura, da humidade e da temperatura: de 1 a 7 dias. Cada peça traz o tempo de secagem e como saber se está seca.</p></details>
+    <details><summary>Os moldes são mesmo à escala 1:1?</summary><p>Sim, em A4 e em milímetros, com um quadrado de controlo para confirmares o tamanho antes de começar.</p></details>
+    <details><summary>É uma subscrição? Recebo alguma coisa em papel?</summary><p>Não e não. Pagamento único, tudo em PDF: lês no telemóvel e imprimes em casa.</p></details>
+    <details><summary>Quando recebo?</summary><p>Logo a seguir à compra, por e-mail.</p></details>
+    <details><summary>O que tem de diferente dos vídeos gratuitos do YouTube?</summary><p>A medida. Os vídeos mostram a peça; aqui tens o molde 1:1 de cada peça, em 3 tamanhos, com o encolhimento calculado. É isso que faz a peça sair certa.</p></details>
+  </div>
+</section>
+
+<!-- ==== 9. LEGAIS ==== -->
+<footer>
+  <div class="w">
+    <p>Barro em Casa · Produto digital em PDF · <a href="mailto:ars.omnia.01@gmail.com">Contacto</a></p>
+    <p style="margin-top:10px">Este site não faz parte da Meta Platforms, Inc. nem do Facebook, e não é apoiado pela Meta de forma alguma. Facebook é uma marca registada da Meta Platforms, Inc.</p>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var q=location.search;
+  if(!q)return;
+  document.querySelectorAll('a.btn').forEach(function(a){
+    var h=a.getAttribute('href');
+    if(h&&h.charAt(0)!=='#'){a.setAttribute('href',h+(h.indexOf('?')<0?q:'&'+q.slice(1)));}
+  });
+})();
+</script>
+</body>
+</html>
